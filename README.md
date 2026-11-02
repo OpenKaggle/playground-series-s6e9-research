@@ -1,5 +1,7 @@
 # Playground Series S6E9 — research archive
 
+**Publication gate: 2026-09-30T23:59Z** (= playground-series-s6e9 submission end; already elapsed — repo is public-eligible; visibility decision is separate)
+
 An OpenKaggle source-and-provenance archive for the archived `Will_Buy_EV`
 ROC-AUC campaign. This is not a copy of the competition workspace.
 
