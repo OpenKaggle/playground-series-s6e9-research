@@ -38,6 +38,8 @@ python src/validate_submission.py \
   --candidate /private/path/to/artifacts/baseline_3fold/submission_rank_blend.csv
 ```
 
+The submission validator compares IDs as text, including leading zeros, and checks the width of every CSV record. Add `--report path/to/receipt.json` to save the same JSON printed to stdout. A rejected schema returns a nonzero exit status and names the input that failed. Non-finite or undefined statistics are written as `null`. To exercise these gates without competition data, run `python -m unittest discover -s tests -v` from the repository root (requires pandas and NumPy).
+
 Official receipts are in `official/`; machine-readable audits and the experiment ledger are in `reports/`.
 
 ## First verified submission
